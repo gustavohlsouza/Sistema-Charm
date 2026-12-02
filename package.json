@@ -1,0 +1,11 @@
+{
+  "name": "sistema-charm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de gestão para salões de beleza",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "check": "node --check server.mjs && node --check src/app.js"
+  }
+}

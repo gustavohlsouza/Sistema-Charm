@@ -1,0 +1,220 @@
+{
+  "salon": {
+    "name": "Studio Charm",
+    "tagline": "Beleza que combina com você",
+    "phone": "(11) 99999-0000",
+    "address": "Rua das Flores, 120 · São Paulo, SP"
+  },
+  "services": [
+    {
+      "id": "s1",
+      "name": "Corte feminino",
+      "category": "Cabelo",
+      "duration": 60,
+      "price": 95,
+      "color": "#b77e70",
+      "active": true
+    },
+    {
+      "id": "s2",
+      "name": "Escova",
+      "category": "Cabelo",
+      "duration": 45,
+      "price": 70,
+      "color": "#d19b8c",
+      "active": true
+    },
+    {
+      "id": "s3",
+      "name": "Coloração",
+      "category": "Cabelo",
+      "duration": 150,
+      "price": 280,
+      "color": "#917b9a",
+      "active": true
+    },
+    {
+      "id": "s4",
+      "name": "Manicure",
+      "category": "Unhas",
+      "duration": 45,
+      "price": 55,
+      "color": "#dc9eae",
+      "active": true
+    },
+    {
+      "id": "s5",
+      "name": "Pedicure",
+      "category": "Unhas",
+      "duration": 60,
+      "price": 65,
+      "color": "#c88791",
+      "active": true
+    },
+    {
+      "id": "s6",
+      "name": "Design de sobrancelhas",
+      "category": "Estética",
+      "duration": 30,
+      "price": 45,
+      "color": "#a18e79",
+      "active": true
+    },
+    {
+      "id": "s7",
+      "name": "Hidratação",
+      "category": "Cabelo",
+      "duration": 60,
+      "price": 120,
+      "color": "#a58c6d",
+      "active": true
+    }
+  ],
+  "professionals": [
+    {
+      "id": "p1",
+      "name": "Mariana Costa",
+      "role": "Cabeleireira",
+      "phone": "(11) 98888-1001",
+      "commission": 40,
+      "color": "#c47e70",
+      "active": true
+    },
+    {
+      "id": "p2",
+      "name": "Camila Oliveira",
+      "role": "Manicure",
+      "phone": "(11) 98888-1002",
+      "commission": 45,
+      "color": "#aa7590",
+      "active": true
+    },
+    {
+      "id": "p3",
+      "name": "Juliana Santos",
+      "role": "Colorista",
+      "phone": "(11) 98888-1003",
+      "commission": 40,
+      "color": "#7d8795",
+      "active": true
+    },
+    {
+      "id": "p4",
+      "name": "Beatriz Lima",
+      "role": "Esteticista",
+      "phone": "(11) 98888-1004",
+      "commission": 50,
+      "color": "#927d65",
+      "active": true
+    }
+  ],
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Ana Clara Mendes",
+      "phone": "(11) 99741-2368",
+      "email": "ana.clara@email.com",
+      "birthday": "1992-07-14",
+      "notes": "Prefere tonalidades naturais.",
+      "visits": 18,
+      "spent": 1840,
+      "createdAt": "2025-01-12"
+    },
+    {
+      "id": "c2",
+      "name": "Fernanda Almeida",
+      "phone": "(11) 99812-5421",
+      "email": "fernanda.a@email.com",
+      "birthday": "1988-11-03",
+      "notes": "",
+      "visits": 9,
+      "spent": 920,
+      "createdAt": "2025-04-08"
+    },
+    {
+      "id": "c3",
+      "name": "Larissa Rodrigues",
+      "phone": "(11) 99678-1290",
+      "email": "lari.rodrigues@email.com",
+      "birthday": "1995-02-21",
+      "notes": "Alergia a esmalte com tolueno.",
+      "visits": 24,
+      "spent": 2670,
+      "createdAt": "2024-10-22"
+    },
+    {
+      "id": "c4",
+      "name": "Patrícia Ferreira",
+      "phone": "(11) 99122-6745",
+      "email": "patriciaf@email.com",
+      "birthday": "1990-09-08",
+      "notes": "",
+      "visits": 6,
+      "spent": 540,
+      "createdAt": "2025-08-16"
+    },
+    {
+      "id": "c5",
+      "name": "Isabela Nunes",
+      "phone": "(11) 99563-4018",
+      "email": "isa.nunes@email.com",
+      "birthday": "2000-04-17",
+      "notes": "",
+      "visits": 12,
+      "spent": 1130,
+      "createdAt": "2025-02-03"
+    },
+    {
+      "id": "c6",
+      "name": "Camila Duarte",
+      "phone": "(11) 99401-8892",
+      "email": "camila.d@email.com",
+      "birthday": "1986-12-29",
+      "notes": "Cabelos sensíveis.",
+      "visits": 3,
+      "spent": 390,
+      "createdAt": "2025-09-12"
+    },
+    {
+      "id": "c7",
+      "name": "Sofia Carvalho",
+      "phone": "(11) 99221-7052",
+      "email": "sofia.c@email.com",
+      "birthday": "1997-05-09",
+      "notes": "",
+      "visits": 15,
+      "spent": 1490,
+      "createdAt": "2024-12-09"
+    }
+  ],
+  "appointments": [],
+  "transactions": [
+    {
+      "id": "t1",
+      "description": "Serviços realizados · ontem",
+      "type": "income",
+      "category": "Serviços",
+      "amount": 1260,
+      "date": "2026-12-01",
+      "method": "Pix"
+    },
+    {
+      "id": "t2",
+      "description": "Compra de produtos",
+      "type": "expense",
+      "category": "Produtos",
+      "amount": 285,
+      "date": "2026-12-01",
+      "method": "Cartão"
+    },
+    {
+      "id": "t3",
+      "description": "Serviços realizados · hoje",
+      "type": "income",
+      "category": "Serviços",
+      "amount": 840,
+      "date": "2026-12-02",
+      "method": "Cartão"
+    }
+  ]
+}
